@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What debt ratio is allowed for mortgage eligibility?",
+    "answer": "The maximum debt ratio for the demo mortgage policy is 35 percent.",
+    "expected_sources": ["loans.md"]
+  },
+  {
+    "question": "How long are audit logs retained?",
+    "answer": "Audit logs are retained for seven years.",
+    "expected_sources": ["security.md"]
+  }
+]
